@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1 class="nome">
+            Niger Salles Lima
+        </h1>
+
+        <nav>
+
+            <a href="#" class="ativo"
+            onclick="trocarConteudo(
+                'Olá! Niger S. L.',
+                'Olá, Sou Niger tenho 17 anos e estudo no Mediotec Senac, cursando o técnico em desenvolvimento de sistemas. 
+                Meu hobbie favorito e o principal em que mais me dedico é a música. 
+                Estou com um projeto de um album de música indie e já tenho lançado o meu primeiro projeto, um álbum de música eletrônica. 
+                Eu Também tenho uma banda na qual eu sou o baterista.',
+                this
+            )">
+                Home
+            </a>
+
+            <a href="#"
+            onclick="trocarConteudo(
+                'Sobre esse portifólio',
+                'Um portfólio é uma coleção organizada dos melhores trabalhos, projetos e habilidades de um profissional ou empresa, servindo como uma vitrine para demonstrar competências de forma prática.',
+                this
+            )">
+                Sobre
+            </a>
+
+            <a href="#">
+                Sair
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="inicio">
+
+        <div class="texto-intro">
+
+            <h2 id="titulo">
+                Olá! Niger Salles Lima
+            </h2>
+
+            <p id="paragrafo">
+                Olá, Sou Niger tenho 17 anos e estudo no Mediotec Senac, cursando o técnico em desenvolvimento de sistemas. 
+                Meu hobbie favorito e o principal em que mais me dedico é a música. 
+                Estou com um projeto de um album de música indie e já tenho lançado o meu primeiro projeto, um álbum de música eletrônica. 
+                Eu Também tenho uma banda na qual eu sou o baterista.
+            </p>
+
+        </div>
+
+        <div class="foto-container">
+
+            <img 
+            src="https://i1.sndcdn.com/avatars-bYSnC2fvSd5t6Zjp-9zhVig-t500x500.jpg"
+            alt="foto"
+            class="foto">
+
+        </div>
+
+    </main>
+
+    <script>
+
+        function trocarConteudo(titulo, texto, elemento) {
+
+            document.getElementById("titulo").innerText = titulo;
+
+            document.getElementById("paragrafo").innerText = texto;
+
+            document.querySelectorAll("nav a").forEach(link => {
+                link.classList.remove("ativo");
+            });
+
+            elemento.classList.add("ativo");
+        }
+
+    </script>
+
+</body>
+</html>
